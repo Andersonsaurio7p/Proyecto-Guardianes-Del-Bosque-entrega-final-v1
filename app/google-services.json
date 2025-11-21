@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341015532254",
+    "project_id": "guardianesbsoquev1",
+    "storage_bucket": "guardianesbsoquev1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341015532254:android:374bdf6c17e734f3b0284f",
+        "android_client_info": {
+          "package_name": "com.example.guardianesbosquev1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3ywbydp5o4Qvup68nt2EGZm8m9uCaong"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
